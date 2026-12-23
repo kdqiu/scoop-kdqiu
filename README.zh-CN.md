@@ -24,9 +24,10 @@ scoop install centbrowser
 
 | 清单                                     | 说明                                          | 版本          | 类型  | 阻止自更新 |
 | -------------------------------------- | ------------------------------------------- | ----------- | --- | ----- |
-| [aitiy](bucket/aitiy.json)             | 本地优先的桌面效率工具，集成鼠标手势、智能截图、OCR、贴图、选词工具栏与屏幕边缘触发 | 1.1.1       | 便携版 | 写配置项  |
-| [centbrowser](bucket/centbrowser.json) | Cent Browser — 功能最丰富的 Chromium 内核浏览器        | 5.3.1184.63 | 便携版 | 写配置项  |
-| [morz](bucket/morz.json)               | Morz（墨与纸）— 所见即所得 Markdown 编辑器，支持双向链接、表格公式与 PDF/Word 导出 | 0.1.9       | 便携版 | 写配置项  |
+| [aitiy](bucket/aitiy.json)             | 本地优先的桌面效率工具，集成鼠标手势、智能截图、OCR、贴图、选词工具栏与屏幕边缘触发 | 1.1.3       | 便携版 | 写配置项  |
+| [centbrowser](bucket/centbrowser.json) | Cent Browser — 功能最丰富的 Chromium 内核浏览器        | 5.3.1184.79 | 便携版 | 写配置项  |
+| [morz](bucket/morz.json)               | Morz（墨与纸）— 所见即所得 Markdown 编辑器，支持双向链接、表格公式与 PDF/Word 导出 | 0.1.21      | 便携版 | 写配置项  |
+| [sip](bucket/sip.json)                 | Sip（细品）— 原生桌面阅读器，支持 RSS、电子书、播客、双语逐句稿与 AI 伴读 | 0.5.1       | 便携版 | 仅手动检查 |
 | [su](bucket/su.json)                   | Su（素）— 原生渲染的 Markdown 笔记应用，支持手写、画布与编辑历史                | 1.19.0      | 便携版 | 写配置项  |
 
 ## 安装

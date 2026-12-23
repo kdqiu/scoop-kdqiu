@@ -24,9 +24,10 @@ Manifests live in **buckets**. `main` and `extras` are the official ones and are
 
 | Manifest | Description | Version | Type | Stop self-update |
 | --- | --- | --- | --- | --- |
-| [aitiy](bucket/aitiy.json) | Local-first desktop productivity tool with mouse gestures, screenshots, OCR and screen edge triggers | 1.1.1 | Portable | Write a config key |
-| [centbrowser](bucket/centbrowser.json) | Cent Browser — The Most Feature Rich Chromium | 5.3.1184.63 | Portable | Write a config key |
-| [morz](bucket/morz.json) | Morz — WYSIWYG Markdown editor with wiki links, table formulas and PDF/Word export | 0.1.9 | Portable | Write a config key |
+| [aitiy](bucket/aitiy.json) | Local-first desktop productivity tool with mouse gestures, screenshots, OCR and screen edge triggers | 1.1.3 | Portable | Write a config key |
+| [centbrowser](bucket/centbrowser.json) | Cent Browser — The Most Feature Rich Chromium | 5.3.1184.79 | Portable | Write a config key |
+| [morz](bucket/morz.json) | Morz — WYSIWYG Markdown editor with wiki links, table formulas and PDF/Word export | 0.1.21 | Portable | Write a config key |
+| [sip](bucket/sip.json) | Sip — native desktop reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance | 0.5.1 | Portable | Manual check only |
 | [su](bucket/su.json) | Su — native-rendered Markdown notes app with handwriting, canvas and edit history | 1.19.0 | Portable | Write a config key |
 
 ## Install
