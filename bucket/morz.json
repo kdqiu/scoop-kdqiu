@@ -1,5 +1,5 @@
 {
-    "version": "0.1.21",
+    "version": "0.1.22",
     "description": "WYSIWYG Markdown editor with wiki links, table formulas, and PDF/Word export",
     "homepage": "https://morz.app/",
     "license": "MIT",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://dl.morz.app/v0.1.21/Morz_0.1.21_portable.7z",
-            "hash": "6375da8c4e7f1e29e8ac379bd9e5d874c2b5485d7aa0ac8fde4584724ff6ac57"
+            "url": "https://dl.morz.app/v0.1.22/Morz_0.1.22_portable.7z",
+            "hash": "4d4bfcfe4c3d20b31053beec0f8beb9f75ec61b38dbea99efaddf8992b29a531"
         }
     },
     "bin": "morz.exe",
