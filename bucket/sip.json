@@ -1,5 +1,5 @@
 {
-    "version": "0.5.18",
+    "version": "0.5.19",
     "description": "Native desktop reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance",
     "homepage": "https://sip.qiaomu.ai/",
     "license": "AGPL-3.0",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/joeseesun/sip/releases/download/v0.5.18/Sip-0.5.18-windows-x86_64.zip",
-            "hash": "b8a64fb1a9563764d66f96752dce8834b1ff68a1a5427fa55ba4df13e22262e9"
+            "url": "https://github.com/joeseesun/sip/releases/download/v0.5.19/Sip-0.5.19-windows-x86_64.zip",
+            "hash": "781071ecfb574a4d28560ddf7773a70a2f087f36340f42a940ec989131e03759"
         }
     },
     "extract_dir": "Sip",
